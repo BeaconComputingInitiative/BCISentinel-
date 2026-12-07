@@ -1,0 +1,270 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0007",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0007-D000005-R0001",
+  "repository": "BeaconComputingInitiative/BCISentinel-",
+  "snapshot_commit": "9b2d5b0e7867f58e78e7a888ec769054114df596",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [
+    {
+      "path": "docs/DEVELOPERS_LOG.md",
+      "kind": "developer_log",
+      "sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163"
+    }
+  ],
+  "coverage": {
+    "documents_hashed": 3,
+    "unresolved_original_creation_dates": 3,
+    "alignment_counts": {
+      "LATEST_COMMIT_DATE_MATCH": 2,
+      "DEVELOPER_OR_HISTORY_LOG_SOURCE": 1
+    }
+  },
+  "documents": [
+    {
+      "path": "CONTRIBUTING.md",
+      "project_number": "P0007",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0007-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "582517cd559d2f99603d01deea187fe612274ab5cf6eb903cf787bb35ce8bfb6",
+      "bytes": 754,
+      "github_blob_sha": "616d95195d4b022852ee4b310912525acbe55826",
+      "source_snapshot_commit": "9b2d5b0e7867f58e78e7a888ec769054114df596",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "77f1f932db8f13ef07bf25523ff5d72c0ef07deb",
+          "author_date": "2026-10-29T10:11:49Z",
+          "committer_date": "2026-10-29T10:11:49Z",
+          "subject": "feat: publish Orbital Sentinel v4.6.11 Auto-Trace, C2 Hunt and ML telemetry"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "77f1f932db8f13ef07bf25523ff5d72c0ef07deb",
+          "author_date": "2026-10-29T10:11:49Z",
+          "committer_date": "2026-10-29T10:11:49Z",
+          "subject": "feat: publish Orbital Sentinel v4.6.11 Auto-Trace, C2 Hunt and ML telemetry"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 02 | 2026-10-29 10:11:49 UTC | [`77f1f932db8`](https://github.com/BeaconComputingInitiative/BCISentinel-/commit/77f1f932db8f13ef07bf25523ff5d72c0ef07deb) | feat: publish Orbital Sentinel v4.6.11 Auto-Trace, C2 Hunt and ML telemetry | [success](https://github.com/BeaconComputingInitiative/BCISentinel-/actions/runs/40855641832) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "77f1f932db8f13ef07bf25523ff5d72c0ef07deb",
+            "log_timestamp": "2026-10-29T10:11:49Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "README.md",
+      "project_number": "P0007",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0007-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "4b5d8e13bc25f2aa712320ff8b44010ec4ecb7df5a0a216bd7129cfd8d734efb",
+      "bytes": 23466,
+      "github_blob_sha": "a8cbcfed4e0d381c49c01d97acf3fc55a4bb4266",
+      "source_snapshot_commit": "9b2d5b0e7867f58e78e7a888ec769054114df596",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Release:** v4.6.13-NETSCOPE \u00b7 **Developer seal:** `CJB-DEV-2026` \u00b7 **Platform:** Kali Linux / Debian-compatible Linux \u00b7 **Python, Docker, Scapy, PyQt6, Prometheus**"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "450a3882017ea1f3ec9377195d4e83965accb60e",
+          "author_date": "2026-10-31T21:47:58Z",
+          "committer_date": "2026-10-31T21:47:58Z",
+          "subject": "test(release): seal capture-interface dropdown with offline enumeration coverage"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "5064f09ee7484735301c7a6208e54ea6d344070c",
+          "author_date": "2026-10-29T10:10:35Z",
+          "committer_date": "2026-10-29T10:10:35Z",
+          "subject": "docs: initialize BCISentinel with Orbital Sentinel 4.6.11 overview"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 01 | 2026-10-29 10:10:35 UTC | [`5064f09ee74`](https://github.com/BeaconComputingInitiative/BCISentinel-/commit/5064f09ee7484735301c7a6208e54ea6d344070c) | docs: initialize BCISentinel with Orbital Sentinel 4.6.11 overview | no per-commit workflow evidence |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163",
+            "log_kind": "developer_log",
+            "line": 19,
+            "excerpt": "| 03 | 2026-10-29 10:35:26 UTC | [`f0ede87adea`](https://github.com/BeaconComputingInitiative/BCISentinel-/commit/f0ede87adea2f02a21f0854a7abcc62ed5796fac) | fix: complete Sentinel integrity installer and document Cerberus BCI guardian | [failure](https://github.com/BeaconComputingInitiative/BCISentinel-/actions/runs/40858841000) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163",
+            "log_kind": "developer_log",
+            "line": 20,
+            "excerpt": "| 04 | 2026-10-29 11:05:09 UTC | [`f0928185fc1`](https://github.com/BeaconComputingInitiative/BCISentinel-/commit/f0928185fc1b1f3d101857ace30bffa33f468bdd) | feat: release v4.6.13 network-scoped 802.11 and plaintext DNS telemetry | [failure](https://github.com/BeaconComputingInitiative/BCISentinel-/actions/runs/40862647833) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163",
+            "log_kind": "developer_log",
+            "line": 25,
+            "excerpt": "| 09 | 2026-10-31 21:42:39 UTC | [`2651114d588`](https://github.com/BeaconComputingInitiative/BCISentinel-/commit/2651114d5884f264f605915d4c01eb93ec79ad0b) | test(sentinel): offline interface selection and preservation of capture history | [failure](https://github.com/BeaconComputingInitiative/BCISentinel-/actions/runs/41244854011) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163",
+            "log_kind": "developer_log",
+            "line": 31,
+            "excerpt": "| 15 | 2026-10-31 21:47:58 UTC | [`450a3882017`](https://github.com/BeaconComputingInitiative/BCISentinel-/commit/450a3882017ea1f3ec9377195d4e83965accb60e) | test(release): seal capture-interface dropdown with offline enumeration coverage | [failure](https://github.com/BeaconComputingInitiative/BCISentinel-/actions/runs/41245261114) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "5064f09ee7484735301c7a6208e54ea6d344070c",
+            "log_timestamp": "2026-10-29T10:10:35Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "f0ede87adea2f02a21f0854a7abcc62ed5796fac",
+            "log_timestamp": "2026-10-29T10:35:26Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "f0928185fc1b1f3d101857ace30bffa33f468bdd",
+            "log_timestamp": "2026-10-29T11:05:09Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "2651114d5884f264f605915d4c01eb93ec79ad0b",
+            "log_timestamp": "2026-10-31T21:42:39Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "450a3882017ea1f3ec9377195d4e83965accb60e",
+            "log_timestamp": "2026-10-31T21:47:58Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/DEVELOPERS_LOG.md",
+      "project_number": "P0007",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0007-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "bd2b1da3549776f911b7ae417adf640ea5f2177d5f41cf69748b2282c019a163",
+      "bytes": 13446,
+      "github_blob_sha": "3f9bf70aaf92a08552ffcda0004b232c4d371786",
+      "source_snapshot_commit": "9b2d5b0e7867f58e78e7a888ec769054114df596",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "9b2d5b0e7867f58e78e7a888ec769054114df596",
+          "author_date": "2026-10-31T21:59:53Z",
+          "committer_date": "2026-10-31T21:59:53Z",
+          "subject": "docs(history): audit 16 Sentinel commits, chat milestones and unresolved interface CI failures"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "9b2d5b0e7867f58e78e7a888ec769054114df596",
+          "author_date": "2026-10-31T21:59:53Z",
+          "committer_date": "2026-10-31T21:59:53Z",
+          "subject": "docs(history): audit 16 Sentinel commits, chat milestones and unresolved interface CI failures"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    }
+  ]
+}
